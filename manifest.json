@@ -1,0 +1,13 @@
+{
+  "name": "Jarvis A.",
+  "short_name": "Jarvis A.",
+  "description": "مساعد صوتي ذكي",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050810",
+  "theme_color": "#050810",
+  "lang": "ar",
+  "dir": "rtl"
+}
